@@ -353,7 +353,7 @@ button {
     background:
         linear-gradient(90deg, rgba(2, 6, 23, 0.98) 0%, rgba(2, 6, 23, 0.86) 38%, rgba(2, 6, 23, 0.62) 100%),
         linear-gradient(180deg, rgba(2, 6, 23, 0.56) 0%, rgba(2, 6, 23, 0.82) 100%),
-        url("web images/hero images/saas-concept-collage.jpg") center right / cover no-repeat,
+        url("assets/optimized/saas-concept-collage.jpg") center right / cover no-repeat,
         #020617;
 }
 
@@ -2074,7 +2074,7 @@ body.pricing-page::before {
     background:
         linear-gradient(180deg, rgba(2, 6, 23, 0.88) 0%, rgba(2, 6, 23, 0.94) 52%, rgba(2, 6, 23, 0.98) 100%),
         linear-gradient(90deg, rgba(2, 6, 23, 0.96), rgba(15, 23, 42, 0.78)),
-        url("web images/hero images/standard-quality-control-concept-m.jpg") center / cover no-repeat,
+        url("assets/optimized/standard-quality-control-concept-m.jpg") center / cover no-repeat,
         #020617;
     color: #ffffff;
 }
