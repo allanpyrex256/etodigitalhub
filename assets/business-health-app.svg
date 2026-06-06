@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Health clinic website and appointment app preview</title>
+  <desc id="desc">A clinic website dashboard and mobile appointment app preview for health and fitness businesses.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="0.55" stop-color="#f0fdf4"/>
+      <stop offset="1" stop-color="#f8f2ff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#059669"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#064e3b" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="96" y="108" width="552" height="356" rx="28" fill="#ffffff"/>
+    <rect x="130" y="146" width="180" height="26" rx="13" fill="#17072b"/>
+    <rect x="130" y="212" width="218" height="156" rx="24" fill="#d1fae5"/>
+    <path d="M240 240 V342 M189 291 H291" stroke="url(#accent)" stroke-width="22" stroke-linecap="round"/>
+    <rect x="396" y="204" width="154" height="42" rx="14" fill="#ecfeff"/>
+    <rect x="396" y="270" width="154" height="42" rx="14" fill="#f0fdf4"/>
+    <rect x="396" y="336" width="154" height="42" rx="14" fill="#f8f2ff"/>
+    <rect x="396" y="404" width="124" height="30" rx="15" fill="url(#accent)"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="614" y="80" width="218" height="430" rx="40" fill="#17072b"/>
+    <rect x="632" y="110" width="182" height="370" rx="28" fill="#ffffff"/>
+    <rect x="658" y="146" width="108" height="16" rx="8" fill="#17072b"/>
+    <rect x="658" y="192" width="132" height="88" rx="22" fill="#d1fae5"/>
+    <path d="M724 212 V260 M700 236 H748" stroke="#059669" stroke-width="13" stroke-linecap="round"/>
+    <rect x="658" y="312" width="132" height="34" rx="13" fill="#ecfeff"/>
+    <rect x="658" y="362" width="132" height="34" rx="13" fill="#f0fdf4"/>
+    <rect x="658" y="430" width="132" height="30" rx="15" fill="url(#accent)"/>
+  </g>
+</svg>
