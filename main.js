@@ -372,7 +372,7 @@ import Lenis from './node_modules/lenis/dist/lenis.mjs';
                 '\n\nSent from The ETO Hub website.';
 
             const mailto =
-                'mailto:support@etohubs.com?subject=' +
+                'mailto:info@etohubs.com?subject=' +
                 encodeURIComponent(subject) +
                 '&body=' +
                 encodeURIComponent(body);
@@ -383,8 +383,9 @@ import Lenis from './node_modules/lenis/dist/lenis.mjs';
 
             window.setTimeout(function () {
                 formStatus.textContent =
-                    'If nothing opened, email support@etohubs.com directly with the same details.';
+                    'If nothing opened, email info@etohubs.com directly with the same details.';
             }, 1200);
         });
     }
 })();
+
