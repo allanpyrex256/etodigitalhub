@@ -1,6 +1,3 @@
 {
-  "rewrites": [
-    { "source": "/sitemap.xml", "destination": "/public/sitemap.xml" }
-  ],
-  "cleanUrls": true
+    "cleanUrls": true
 }
